@@ -189,3 +189,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+# uv run python -m src.datasets.annotate --input data/processed/dhiadev/annotated.csv

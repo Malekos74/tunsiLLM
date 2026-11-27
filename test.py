@@ -2,8 +2,11 @@ import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM
 from peft import PeftModel
 
-BASE_MODEL = "Qwen/Qwen3-0.6B"
-ADAPTER_PATH = "./adapter/content"
+# BASE_MODEL = "Qwen/Qwen3-0.6B"
+# ADAPTER_PATH = "./adapter/content_06b/tunsi_qwen3_06b_lora"
+BASE_MODEL = "Qwen/Qwen3-4B"
+ADAPTER_PATH = "./adapter/content_4b/tunsi_qwen3_4b_lora"
+
 
 print("Loading tokenizer...")
 tokenizer = AutoTokenizer.from_pretrained(BASE_MODEL)
